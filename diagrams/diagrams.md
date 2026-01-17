@@ -1,3 +1,3 @@
 Diagrams
 
-![test diagram](test.svg)
+![test diagram](./test.svg)
